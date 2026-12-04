@@ -15,7 +15,7 @@ or installed by the cumulative updates in older versions).
 
 The executable size is around 26-31 KB.
 
-- Open the `msvc\ucrt\superUser.sln` solution with Visual Studio.
+- Open the `msvc\ucrt\superUser.slnx` solution with Visual Studio.
 - In the toolbar, choose the _Release_ configuration.
 - Select the platform (_x64_, _x86_, _ARM_ or _ARM64_).
 - Build the solution (menu _Build > Build Solution_, or press _Ctrl+Shift+B_).
